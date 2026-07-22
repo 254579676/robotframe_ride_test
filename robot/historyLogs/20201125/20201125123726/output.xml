@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 3.1.2 (Python 3.7.1 on win32)" generated="20201125 12:36:47.633" rpa="false">
+<suite id="s1" name="超乐场运营管理平台" source="D:\EclipseWork\AutoTest\超乐场运营管理平台">
+<suite id="s1-s1" name="冒烟测试" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试">
+<suite id="s1-s1-s1" name="000-控件演示" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\000-控件演示.robot">
+<kw name="Run Keywords" library="BuiltIn" type="setup">
+<doc>Executes all the given keywords in a sequence.</doc>
+<arguments>
+<arg>运行参数</arg>
+<arg>AND</arg>
+<arg>登录</arg>
+</arguments>
+<kw name="运行参数" library="环境变量">
+<kw name="Set Selenium Speed" library="Selenium2Library">
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<arguments>
+<arg>0.2</arg>
+</arguments>
+<status status="PASS" starttime="20201125 12:36:47.923" endtime="20201125 12:36:47.923"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+</arguments>
+<assign>
+<var>${url}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.923" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201125 12:36:47.923" endtime="20201125 12:36:47.924"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${url}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.924" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201125 12:36:47.924" endtime="20201125 12:36:47.925"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>15300000000</arg>
+</arguments>
+<assign>
+<var>${user}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.925" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.925" endtime="20201125 12:36:47.925"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.926" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.926" endtime="20201125 12:36:47.926"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>00000000</arg>
+</arguments>
+<assign>
+<var>${pwd}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.927" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.926" endtime="20201125 12:36:47.927"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.927" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.927" endtime="20201125 12:36:47.927"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>京东旗舰店</arg>
+</arguments>
+<assign>
+<var>${add_org_name}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.928" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201125 12:36:47.927" endtime="20201125 12:36:47.928"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_org_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.928" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201125 12:36:47.928" endtime="20201125 12:36:47.928"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>aotu</arg>
+</arguments>
+<assign>
+<var>${add_role_name}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.929" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201125 12:36:47.928" endtime="20201125 12:36:47.929"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_role_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.930" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201125 12:36:47.929" endtime="20201125 12:36:47.930"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>18100000000</arg>
+</arguments>
+<assign>
+<var>${add_user}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.931" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.930" endtime="20201125 12:36:47.931"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.931" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201125 12:36:47.931" endtime="20201125 12:36:47.931"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>水豆腐</arg>
+</arguments>
+<assign>
+<var>${add_user_name}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.932" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201125 12:36:47.932" endtime="20201125 12:36:47.932"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.932" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201125 12:36:47.932" endtime="20201125 12:36:47.933"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>上海闵行区上海浦江万达</arg>
+</arguments>
+<assign>
+<var>${query_shopname}</var>
+</assign>
+<msg timestamp="20201125 12:36:47.933" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201125 12:36:47.933" endtime="20201125 12:36:47.933"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${query_shopname}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.934" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201125 12:36:47.933" endtime="20201125 12:36:47.934"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:36:47.922" endtime="20201125 12:36:47.934"></status>
+</kw>
+<kw name="登录" library="商户后台操作-页面元素">
+<kw name="打开浏览器" library="常用方法">
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+<arg>Chrome</arg>
+</arguments>
+<kw name="Open Browser" library="Selenium2Library">
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<arguments>
+<arg>${url}</arg>
+<arg>${ietype}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:47.935" level="INFO">Opening browser 'Chrome' to base url 'http://static.saas.rc3.kiscloud.net/#/login'.</msg>
+<status status="PASS" starttime="20201125 12:36:47.935" endtime="20201125 12:36:53.688"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:36:47.934" endtime="20201125 12:36:53.689"></status>
+</kw>
+<kw name="浏览器最大化" library="常用方法">
+<kw name="Maximize Browser Window" library="Selenium2Library">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20201125 12:36:53.696" endtime="20201125 12:36:56.055"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:36:53.692" endtime="20201125 12:36:56.055"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@maxlength='11']</arg>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:56.057" level="INFO">Typing text '15300000000' into text field 'xpath=//input[@maxlength='11']'.</msg>
+<status status="PASS" starttime="20201125 12:36:56.056" endtime="20201125 12:36:56.869"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@type='password']</arg>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201125 12:36:56.870" level="INFO">Typing text '00000000' into text field 'xpath=//input[@type='password']'.</msg>
+<status status="PASS" starttime="20201125 12:36:56.869" endtime="20201125 12:36:57.623"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[text()='登录']</arg>
+</arguments>
+<msg timestamp="20201125 12:36:57.634" level="INFO">Clicking element 'xpath=//span[text()='登录']'.</msg>
+<status status="PASS" starttime="20201125 12:36:57.629" endtime="20201125 12:36:58.118"></status>
+</kw>
+<kw name="Wait Until Element Contains" library="Selenium2Library">
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<arguments>
+<arg>xpath=//a[text()='权限']</arg>
+<arg>权限</arg>
+<arg>10</arg>
+</arguments>
+<status status="PASS" starttime="20201125 12:36:58.118" endtime="20201125 12:37:02.150"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:36:47.934" endtime="20201125 12:37:02.150"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:36:47.922" endtime="20201125 12:37:02.150"></status>
+</kw>
+<test id="s1-s1-s1-t1" name="996-打开本地html">
+<kw name="Open Browser" library="Selenium2Library">
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<arguments>
+<arg>C:\robot\logs\report.html</arg>
+<arg>chrome,</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.152" level="INFO">Opening browser 'chrome,' to base url 'C:obotlogseport.html'.</msg>
+<kw name="Capture Page Screenshot" library="Selenium2Library">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20201125 12:37:02.737" level="INFO" html="yes">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-48.png"&gt;&lt;img src="selenium-screenshot-48.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20201125 12:37:02.152" endtime="20201125 12:37:02.738"></status>
+</kw>
+<msg timestamp="20201125 12:37:02.744" level="FAIL">ValueError: chrome, is not a supported browser.</msg>
+<status status="FAIL" starttime="20201125 12:37:02.151" endtime="20201125 12:37:02.744"></status>
+</kw>
+<status status="FAIL" starttime="20201125 12:37:02.151" endtime="20201125 12:37:02.745" critical="yes">ValueError: chrome, is not a supported browser.</status>
+</test>
+<status status="FAIL" starttime="20201125 12:36:47.701" endtime="20201125 12:37:02.745"></status>
+</suite>
+<suite id="s1-s1-s2" name="001-权限-系统管理" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\001-权限-系统管理.robot">
+<kw name="Run Keywords" library="BuiltIn" type="setup">
+<doc>Executes all the given keywords in a sequence.</doc>
+<arguments>
+<arg>运行参数</arg>
+<arg>AND</arg>
+<arg>登录</arg>
+</arguments>
+<kw name="运行参数" library="环境变量">
+<kw name="Set Selenium Speed" library="Selenium2Library">
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<arguments>
+<arg>0.2</arg>
+</arguments>
+<status status="PASS" starttime="20201125 12:37:02.765" endtime="20201125 12:37:02.765"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+</arguments>
+<assign>
+<var>${url}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.765" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201125 12:37:02.765" endtime="20201125 12:37:02.765"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${url}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.766" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201125 12:37:02.765" endtime="20201125 12:37:02.766"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>15300000000</arg>
+</arguments>
+<assign>
+<var>${user}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.766" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.766" endtime="20201125 12:37:02.766"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.767" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.767" endtime="20201125 12:37:02.767"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>00000000</arg>
+</arguments>
+<assign>
+<var>${pwd}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.767" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.767" endtime="20201125 12:37:02.768"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.768" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.768" endtime="20201125 12:37:02.768"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>京东旗舰店</arg>
+</arguments>
+<assign>
+<var>${add_org_name}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.769" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201125 12:37:02.769" endtime="20201125 12:37:02.769"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_org_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.769" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201125 12:37:02.769" endtime="20201125 12:37:02.769"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>aotu</arg>
+</arguments>
+<assign>
+<var>${add_role_name}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.770" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201125 12:37:02.770" endtime="20201125 12:37:02.770"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_role_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.770" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201125 12:37:02.770" endtime="20201125 12:37:02.770"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>18100000000</arg>
+</arguments>
+<assign>
+<var>${add_user}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.772" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.771" endtime="20201125 12:37:02.772"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.772" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201125 12:37:02.772" endtime="20201125 12:37:02.772"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>水豆腐</arg>
+</arguments>
+<assign>
+<var>${add_user_name}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.773" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201125 12:37:02.772" endtime="20201125 12:37:02.773"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user_name}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.774" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201125 12:37:02.773" endtime="20201125 12:37:02.774"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>上海闵行区上海浦江万达</arg>
+</arguments>
+<assign>
+<var>${query_shopname}</var>
+</assign>
+<msg timestamp="20201125 12:37:02.775" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201125 12:37:02.774" endtime="20201125 12:37:02.775"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${query_shopname}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.776" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201125 12:37:02.776" endtime="20201125 12:37:02.777"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:02.764" endtime="20201125 12:37:02.777"></status>
+</kw>
+<kw name="登录" library="商户后台操作-页面元素">
+<kw name="打开浏览器" library="常用方法">
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+<arg>Chrome</arg>
+</arguments>
+<kw name="Open Browser" library="Selenium2Library">
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<arguments>
+<arg>${url}</arg>
+<arg>${ietype}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:02.778" level="INFO">Opening browser 'Chrome' to base url 'http://static.saas.rc3.kiscloud.net/#/login'.</msg>
+<status status="PASS" starttime="20201125 12:37:02.778" endtime="20201125 12:37:07.870"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:02.777" endtime="20201125 12:37:07.870"></status>
+</kw>
+<kw name="浏览器最大化" library="常用方法">
+<kw name="Maximize Browser Window" library="Selenium2Library">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20201125 12:37:07.871" endtime="20201125 12:37:10.203"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:07.870" endtime="20201125 12:37:10.203"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@maxlength='11']</arg>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:10.204" level="INFO">Typing text '15300000000' into text field 'xpath=//input[@maxlength='11']'.</msg>
+<status status="PASS" starttime="20201125 12:37:10.204" endtime="20201125 12:37:10.983"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@type='password']</arg>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:10.984" level="INFO">Typing text '00000000' into text field 'xpath=//input[@type='password']'.</msg>
+<status status="PASS" starttime="20201125 12:37:10.984" endtime="20201125 12:37:11.793"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[text()='登录']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:11.793" level="INFO">Clicking element 'xpath=//span[text()='登录']'.</msg>
+<status status="PASS" starttime="20201125 12:37:11.793" endtime="20201125 12:37:12.261"></status>
+</kw>
+<kw name="Wait Until Element Contains" library="Selenium2Library">
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<arguments>
+<arg>xpath=//a[text()='权限']</arg>
+<arg>权限</arg>
+<arg>10</arg>
+</arguments>
+<status status="PASS" starttime="20201125 12:37:12.262" endtime="20201125 12:37:19.139"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:02.777" endtime="20201125 12:37:19.140"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:02.764" endtime="20201125 12:37:19.141"></status>
+</kw>
+<test id="s1-s1-s2-t1" name="模块检查">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:19.153" level="INFO">Clicking element 'xpath=//a[text()='权限']'.</msg>
+<status status="PASS" starttime="20201125 12:37:19.150" endtime="20201125 12:37:19.766"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:19.148" endtime="20201125 12:37:19.766"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:19.142" endtime="20201125 12:37:19.766" critical="yes"></status>
+</test>
+<test id="s1-s1-s2-t2" name="系统管理-商户管理-查看">
+<kw name="判断元素是否存在" library="常用方法">
+<arguments>
+<arg>//span[@data-v-689eca24 and text()='商户管理']</arg>
+</arguments>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<arguments>
+<arg>wait until page contains element</arg>
+<arg>${xpath}</arg>
+<arg>2</arg>
+</arguments>
+<assign>
+<var>${status}</var>
+</assign>
+<kw name="Wait Until Page Contains Element" library="Selenium2Library">
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<arguments>
+<arg>${xpath}</arg>
+<arg>2</arg>
+</arguments>
+<status status="PASS" starttime="20201125 12:37:19.769" endtime="20201125 12:37:19.982"></status>
+</kw>
+<msg timestamp="20201125 12:37:19.982" level="INFO">${status} = True</msg>
+<status status="PASS" starttime="20201125 12:37:19.769" endtime="20201125 12:37:19.982"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:19.768" endtime="20201125 12:37:19.982"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>商户管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:19.983" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='商户管理']'.</msg>
+<status status="PASS" starttime="20201125 12:37:19.983" endtime="20201125 12:37:20.433"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:19.983" endtime="20201125 12:37:20.433"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:19.767" endtime="20201125 12:37:20.434" critical="yes"></status>
+</test>
+<test id="s1-s1-s2-t3" name="系统管理-组织机构-默认查询">
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>组织机构</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:20.438" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='组织机构']'.</msg>
+<status status="PASS" starttime="20201125 12:37:20.437" endtime="20201125 12:37:20.886"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:20.436" endtime="20201125 12:37:20.886"></status>
+</kw>
+<kw name="查询按钮" library="商户后台操作-页面元素">
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button[@class='search-btn ivu-btn ivu-btn-primary']/span[text()='查询']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:20.887" level="INFO">Clicking element 'xpath=//button[@class='search-btn ivu-btn ivu-btn-primary']/span[text()='查询']'.</msg>
+<status status="PASS" starttime="20201125 12:37:20.887" endtime="20201125 12:37:21.626"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:20.886" endtime="20201125 12:37:21.626"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:20.435" endtime="20201125 12:37:21.626" critical="yes"></status>
+</test>
+<test id="s1-s1-s2-t4" name="系统管理-组织机构-添加组织">
+<kw name="添加按钮" library="商户后台操作-页面元素">
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='添加']</arg>
+</arguments>
+<msg timestamp="20201125 12:37:21.629" level="INFO">Clicking element 'xpath=//button/span[text()='添加']'.</msg>
+<status status="PASS" starttime="20201125 12:37:21.628" endtime="20201125 12:37:22.177"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:21.628" endtime="20201125 12:37:22.177"></status>
+</kw>
+<kw name="随机数" library="常用方法">
+<kw name="Evaluate" library="BuiltIn">
+<doc>Evaluates the given expression in Python and returns the results.</doc>
+<arguments>
+<arg>random.randint(1000,9999)</arg>
+<arg>random</arg>
+</arguments>
+<assign>
+<var>${ranNumber}</var>
+</assign>
+<msg timestamp="20201125 12:37:22.179" level="INFO">${ranNumber} = 7364</msg>
+<status status="PASS" starttime="20201125 12:37:22.179" endtime="20201125 12:37:22.179"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${ranNumber}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:22.180" level="INFO">${ranNumber} = 7364</msg>
+<status status="PASS" starttime="20201125 12:37:22.179" endtime="20201125 12:37:22.180"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:22.178" endtime="20201125 12:37:22.180"></status>
+</kw>
+<kw name="添加-组织" library="商户后台操作-权限">
+<arguments>
+<arg>大玩家超乐场</arg>
+<arg>${add_org_name}</arg>
+<arg>${ranNumber}</arg>
+<arg>门店</arg>
+</arguments>
+<kw name="等待" library="常用方法">
+<arguments>
+<arg>1</arg>
+</arguments>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>${times}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:23.183" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201125 12:37:22.181" endtime="20201125 12:37:23.183"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:22.180" endtime="20201125 12:37:23.183"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@class='vue-treeselect__input']</arg>
+<arg>${per_org}</arg>
+</arguments>
+<msg timestamp="20201125 12:37:23.184" level="INFO">Typing text '大玩家超乐场' into text field 'xpath=//input[@class='vue-treeselect__input']'.</msg>
+<status status="PASS" starttime="20201125 12:37:23.183" endtime="20201125 12:37:23.905"></status>
+</kw>
+<kw name="Press Keys" library="Selenium2Library">
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<arguments>
+<arg>xpath=//input[@class='vue-treeselect__input']</arg>
+<arg>\ue015</arg>
+</arguments>
+<msg timestamp="20201125 12:37:23.908" level="INFO">Sending key(s) ('\ue015',) to xpath=//input[@class='vue-treeselect__input'] element.</msg>
+<msg timestamp="20201125 12:37:24.582" level="INFO">Sending key </msg>
+<status status="PASS" starttime="20201125 12:37:23.905" endtime="20201125 12:37:24.792"></status>
+</kw>
+<kw name="Press Keys" library="Selenium2Library">
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<arguments>
+<arg>xpath=//input[@class='vue-treeselect__input']</arg>
+<arg>\ue007</arg>
+</arguments>
+<msg timestamp="20201125 12:37:24.793" level="INFO">Sending key(s) ('\ue007',) to xpath=//input[@class='vue-treeselect__input'] element.</msg>
+<msg timestamp="20201125 12:37:25.462" level="INFO">Sending key </msg>
+<status status="PASS" starttime="20201125 12:37:24.792" endtime="20201125 12:37:25.686"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@placeholder='请输入组织名称']</arg>
+<arg>${org_name}</arg>
+</arguments>
+<status status="FAIL" starttime="20201125 12:37:25.686" endtime="20201125 12:37:25.686"></status>
+</kw>
+<status status="FAIL" starttime="20201125 12:37:22.180" endtime="20201125 12:37:25.687"></status>
+</kw>
+<status status="FAIL" starttime="20201125 12:37:21.627" endtime="20201125 12:37:25.687" critical="yes">Execution terminated by signal</status>
+</test>
+<test id="s1-s1-s2-t5" name="系统管理-组织机构-查询翻页">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.687" endtime="20201125 12:37:25.689" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t6" name="系统管理-组织机构-组织名称-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.689" endtime="20201125 12:37:25.691" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t7" name="系统管理-组织机构-组织状态-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.692" endtime="20201125 12:37:25.695" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t8" name="系统管理-组织机构-编辑组织">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.695" endtime="20201125 12:37:25.698" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t9" name="系统管理-组织机构-组织详情">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.699" endtime="20201125 12:37:25.701" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t10" name="系统管理-组织机构-删除组织">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.701" endtime="20201125 12:37:25.702" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t11" name="系统管理-组织机构-组织成员穿透">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.703" endtime="20201125 12:37:25.704" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t12" name="系统管理-组织机构-导出">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.705" endtime="20201125 12:37:25.706" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t13" name="系统管理-组织机构-导入">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.706" endtime="20201125 12:37:25.708" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t14" name="系统管理-角色管理-默认查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.709" endtime="20201125 12:37:25.711" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t15" name="系统管理-角色管理-翻页">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.711" endtime="20201125 12:37:25.712" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t16" name="系统管理-角色管理-添加角色">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.714" endtime="20201125 12:37:25.715" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t17" name="系统管理-角色管理-角色名称-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.716" endtime="20201125 12:37:25.717" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t18" name="系统管理-角色管理-角色状态-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.718" endtime="20201125 12:37:25.720" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t19" name="系统管理-角色管理-导入">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.721" endtime="20201125 12:37:25.722" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t20" name="系统管理-角色管理-导出">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.722" endtime="20201125 12:37:25.723" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t21" name="系统管理-角色管理-角色人员穿透">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.724" endtime="20201125 12:37:25.729" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t22" name="系统管理-角色管理-详情">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.729" endtime="20201125 12:37:25.731" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t23" name="系统管理-角色管理-编辑">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.731" endtime="20201125 12:37:25.733" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t24" name="系统管理-角色管理-复制">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.733" endtime="20201125 12:37:25.734" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t25" name="系统管理-角色管理-权限设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.735" endtime="20201125 12:37:25.736" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t26" name="系统管理-角色管理-删除">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.737" endtime="20201125 12:37:25.738" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t27" name="系统管理-员工管理-默认查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.738" endtime="20201125 12:37:25.739" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t28" name="系统管理-员工管理-手机号-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.742" endtime="20201125 12:37:25.744" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t29" name="系统管理-员工管理-姓名-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.744" endtime="20201125 12:37:25.746" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t30" name="系统管理-员工管理-导入">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.747" endtime="20201125 12:37:25.748" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t31" name="系统管理-员工管理-导出">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.750" endtime="20201125 12:37:25.751" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t32" name="系统管理-员工管理-添加">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.753" endtime="20201125 12:37:25.754" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t33" name="系统管理-员工管理-查看详情">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.754" endtime="20201125 12:37:25.756" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t34" name="系统管理-员工管理-重置密码">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.757" endtime="20201125 12:37:25.761" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t35" name="系统管理-员工管理-编辑">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.762" endtime="20201125 12:37:25.763" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s2-t36" name="系统管理-员工管理-删除">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.764" endtime="20201125 12:37:25.765" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<kw name="关闭浏览器" library="常用方法" type="teardown">
+<kw name="Run" library="OperatingSystem">
+<doc>Runs the given command in the system and returns the output.</doc>
+<arguments>
+<arg>taskkill /F /IM chromedriver.exe</arg>
+</arguments>
+<msg timestamp="20201125 12:37:25.774" level="INFO">Running command 'taskkill /F /IM chromedriver.exe 2&gt;&amp;1'.</msg>
+<status status="PASS" starttime="20201125 12:37:25.767" endtime="20201125 12:37:25.972"></status>
+</kw>
+<status status="PASS" starttime="20201125 12:37:25.767" endtime="20201125 12:37:25.973"></status>
+</kw>
+<status status="FAIL" starttime="20201125 12:37:02.747" endtime="20201125 12:37:25.973"></status>
+</suite>
+<suite id="s1-s1-s3" name="002-权限-系统日志" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\002-权限-系统日志.robot">
+<test id="s1-s1-s3-t1" name="系统日志-日志管理">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.982" endtime="20201125 12:37:25.984" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s3-t2" name="系统日志-日志管理-操作系统查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.984" endtime="20201125 12:37:25.985" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s3-t3" name="系统日志-日志管理-操作人员查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.986" endtime="20201125 12:37:25.987" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s3-t4" name="系统日志-日志管理-操作时间查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.988" endtime="20201125 12:37:25.989" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s3-t5" name="系统日志-日志管理-删除1条记录">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:25.990" endtime="20201125 12:37:25.995" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" starttime="20201125 12:37:25.981" endtime="20201125 12:37:25.996"></status>
+</suite>
+<suite id="s1-s1-s4" name="003-权限-门店管理" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\003-权限-门店管理.robot">
+<test id="s1-s1-s4-t1" name="门店列表-导入">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.001" endtime="20201125 12:37:26.003" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t2" name="门店列表-导出">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.004" endtime="20201125 12:37:26.004" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t3" name="门店列表-组织名称-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.005" endtime="20201125 12:37:26.012" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t4" name="门店列表-类型-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.013" endtime="20201125 12:37:26.014" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t5" name="门店列表-片区-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.018" endtime="20201125 12:37:26.020" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t6" name="门店列表-品牌-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.020" endtime="20201125 12:37:26.022" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t7" name="门店列表-门店查看详情">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.023" endtime="20201125 12:37:26.030" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t8" name="门店列表-编辑-门店基础信息">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.031" endtime="20201125 12:37:26.033" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t9" name="门店列表-编辑-门店标签管理">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.034" endtime="20201125 12:37:26.039" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t10" name="门店列表-编辑-业务及其他">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.040" endtime="20201125 12:37:26.045" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t11" name="门店列表-生产二维码">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.045" endtime="20201125 12:37:26.047" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t12" name="门店设置-营业日结算时间设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.047" endtime="20201125 12:37:26.050" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t13" name="门店设置-非会员彩票打印极值设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.051" endtime="20201125 12:37:26.053" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t14" name="门店设置-跑马灯设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.053" endtime="20201125 12:37:26.056" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t15" name="门店设置-游戏币单价设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.057" endtime="20201125 12:37:26.061" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t16" name="门店设置-签赠设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.062" endtime="20201125 12:37:26.063" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t17" name="门店设置-收银台支付方式显示设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.064" endtime="20201125 12:37:26.066" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t18" name="门店设置-打印小票开关配置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.067" endtime="20201125 12:37:26.071" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t19" name="门店设置-收银点设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.072" endtime="20201125 12:37:26.073" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t20" name="门店设置-收银点设置-添加收银台">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.074" endtime="20201125 12:37:26.078" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t21" name="门店设置-收银点设置-添加兑奖台">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.078" endtime="20201125 12:37:26.080" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t22" name="门店设置-收银点设置-添加一体机">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.081" endtime="20201125 12:37:26.084" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t23" name="门店设置-收款项设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.085" endtime="20201125 12:37:26.088" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t24" name="门店设置-套餐设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.088" endtime="20201125 12:37:26.090" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t25" name="门店设置-水吧商品类别设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.091" endtime="20201125 12:37:26.094" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t26" name="门店设置-水吧套餐设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.095" endtime="20201125 12:37:26.096" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t27" name="门店设置-水吧打印设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.099" endtime="20201125 12:37:26.103" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t28" name="门店设置-礼品商品设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.107" endtime="20201125 12:37:26.110" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t29" name="门店设置-自采供应商设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.111" endtime="20201125 12:37:26.113" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t30" name="门店设置-礼品类别设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.114" endtime="20201125 12:37:26.115" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t31" name="门店设置-水吧商品设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.116" endtime="20201125 12:37:26.120" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t32" name="门店设置-出彩票类型配置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.121" endtime="20201125 12:37:26.123" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t33" name="门店设置-刷卡器待机动画设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.123" endtime="20201125 12:37:26.127" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t34" name="门店设置-固件升级设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.127" endtime="20201125 12:37:26.129" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t35" name="门店设置-兑换券设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.129" endtime="20201125 12:37:26.136" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t36" name="门店设置-兑奖台存币开关">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.138" endtime="20201125 12:37:26.140" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t37" name="门店设置-全电子币经营模式">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.145" endtime="20201125 12:37:26.147" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t38" name="门店设置-SVIP权益设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.147" endtime="20201125 12:37:26.149" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t39" name="门店设置-门店短信警告配置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.149" endtime="20201125 12:37:26.154" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t40" name="门店设置-一体机操作设置">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.155" endtime="20201125 12:37:26.157" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t41" name="分组管理-查询">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.160" endtime="20201125 12:37:26.164" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t42" name="分组管理-新建分组">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.166" endtime="20201125 12:37:26.167" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t43" name="分组管理-编辑">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.168" endtime="20201125 12:37:26.169" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t44" name="分组管理-查看">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.170" endtime="20201125 12:37:26.171" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t45" name="分组管理-标签管理-新建标签">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.171" endtime="20201125 12:37:26.173" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t46" name="分组管理-标签管理-修改标签">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.179" endtime="20201125 12:37:26.183" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t47" name="分组管理-标签管理-删除标签">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.185" endtime="20201125 12:37:26.187" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t48" name="分组管理-删除">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.187" endtime="20201125 12:37:26.192" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t49" name="分组管理-标签管理">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.194" endtime="20201125 12:37:26.197" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s1-s4-t50" name="分组管理-标签管理-导出">
+<tags>
+<tag>robot:exit</tag>
+</tags>
+<status status="FAIL" starttime="20201125 12:37:26.198" endtime="20201125 12:37:26.200" critical="yes">Test execution stopped due to a fatal error.</status>
+</test>
+<status status="FAIL" starttime="20201125 12:37:25.999" endtime="20201125 12:37:26.202"></status>
+</suite>
+<status status="FAIL" starttime="20201125 12:36:47.699" endtime="20201125 12:37:26.213"></status>
+</suite>
+<status status="FAIL" starttime="20201125 12:36:47.657" endtime="20201125 12:37:26.232"></status>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="89">Critical Tests</stat>
+<stat pass="3" fail="89">All Tests</stat>
+</total>
+<tag>
+<stat pass="3" fail="2" info="combined" combined="NOT robot:exit">NOT robot:exit</stat>
+<stat pass="0" fail="87">robot:exit</stat>
+</tag>
+<suite>
+<stat pass="3" fail="89" id="s1" name="超乐场运营管理平台">超乐场运营管理平台</stat>
+<stat pass="3" fail="89" id="s1-s1" name="冒烟测试">超乐场运营管理平台.冒烟测试</stat>
+<stat pass="0" fail="1" id="s1-s1-s1" name="000-控件演示">超乐场运营管理平台.冒烟测试.000-控件演示</stat>
+<stat pass="3" fail="33" id="s1-s1-s2" name="001-权限-系统管理">超乐场运营管理平台.冒烟测试.001-权限-系统管理</stat>
+<stat pass="0" fail="5" id="s1-s1-s3" name="002-权限-系统日志">超乐场运营管理平台.冒烟测试.002-权限-系统日志</stat>
+<stat pass="0" fail="50" id="s1-s1-s4" name="003-权限-门店管理">超乐场运营管理平台.冒烟测试.003-权限-门店管理</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

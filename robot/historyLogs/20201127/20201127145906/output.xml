@@ -1,0 +1,1820 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 3.1.2 (Python 3.7.1 on win32)" generated="20201127 14:57:58.699" rpa="false">
+<suite id="s1" name="超乐场运营管理平台" source="D:\EclipseWork\AutoTest\超乐场运营管理平台">
+<suite id="s1-s1" name="冒烟测试" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试">
+<suite id="s1-s1-s1" name="000-控件演示" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\000-控件演示.robot">
+<kw name="Run Keywords" library="BuiltIn" type="setup">
+<doc>Executes all the given keywords in a sequence.</doc>
+<arguments>
+<arg>运行参数</arg>
+<arg>AND</arg>
+<arg>登录</arg>
+</arguments>
+<kw name="运行参数" library="环境变量">
+<kw name="Set Selenium Speed" library="Selenium2Library">
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<arguments>
+<arg>0.3</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:57:58.943" endtime="20201127 14:57:58.943"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+</arguments>
+<assign>
+<var>${url}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.944" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201127 14:57:58.943" endtime="20201127 14:57:58.944"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${url}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.944" level="INFO">${url} = http://static.saas.rc3.kiscloud.net/#/login</msg>
+<status status="PASS" starttime="20201127 14:57:58.944" endtime="20201127 14:57:58.944"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>15300000000</arg>
+</arguments>
+<assign>
+<var>${user}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.945" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.945" endtime="20201127 14:57:58.945"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.946" level="INFO">${user} = 15300000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.945" endtime="20201127 14:57:58.946"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>00000000</arg>
+</arguments>
+<assign>
+<var>${pwd}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.946" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.946" endtime="20201127 14:57:58.946"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.947" level="INFO">${pwd} = 00000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.947" endtime="20201127 14:57:58.947"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>京东旗舰店</arg>
+</arguments>
+<assign>
+<var>${add_org_name}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.948" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201127 14:57:58.947" endtime="20201127 14:57:58.948"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_org_name}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.949" level="INFO">${add_org_name} = 京东旗舰店</msg>
+<status status="PASS" starttime="20201127 14:57:58.948" endtime="20201127 14:57:58.949"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>aotu</arg>
+</arguments>
+<assign>
+<var>${add_role_name}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.949" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201127 14:57:58.949" endtime="20201127 14:57:58.950"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_role_name}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.950" level="INFO">${add_role_name} = aotu</msg>
+<status status="PASS" starttime="20201127 14:57:58.950" endtime="20201127 14:57:58.950"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>18100000000</arg>
+</arguments>
+<assign>
+<var>${add_user}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.951" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.950" endtime="20201127 14:57:58.951"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.951" level="INFO">${add_user} = 18100000000</msg>
+<status status="PASS" starttime="20201127 14:57:58.951" endtime="20201127 14:57:58.951"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>水豆腐</arg>
+</arguments>
+<assign>
+<var>${add_user_name}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.952" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201127 14:57:58.951" endtime="20201127 14:57:58.952"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${add_user_name}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.952" level="INFO">${add_user_name} = 水豆腐</msg>
+<status status="PASS" starttime="20201127 14:57:58.952" endtime="20201127 14:57:58.952"></status>
+</kw>
+<kw name="Set Variable" library="BuiltIn">
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<arguments>
+<arg>上海闵行区上海浦江万达</arg>
+</arguments>
+<assign>
+<var>${query_shopname}</var>
+</assign>
+<msg timestamp="20201127 14:57:58.953" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201127 14:57:58.952" endtime="20201127 14:57:58.953"></status>
+</kw>
+<kw name="Set Global Variable" library="BuiltIn">
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<arguments>
+<arg>${query_shopname}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.954" level="INFO">${query_shopname} = 上海闵行区上海浦江万达</msg>
+<status status="PASS" starttime="20201127 14:57:58.953" endtime="20201127 14:57:58.954"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:57:58.943" endtime="20201127 14:57:58.954"></status>
+</kw>
+<kw name="登录" library="商户后台操作-页面元素">
+<kw name="打开浏览器" library="常用方法">
+<arguments>
+<arg>http://static.saas.rc3.kiscloud.net/#/login</arg>
+<arg>Chrome</arg>
+</arguments>
+<kw name="Open Browser" library="Selenium2Library">
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<arguments>
+<arg>${url}</arg>
+<arg>${ietype}</arg>
+</arguments>
+<msg timestamp="20201127 14:57:58.956" level="INFO">Opening browser 'Chrome' to base url 'http://static.saas.rc3.kiscloud.net/#/login'.</msg>
+<status status="PASS" starttime="20201127 14:57:58.955" endtime="20201127 14:58:03.862"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:57:58.955" endtime="20201127 14:58:03.862"></status>
+</kw>
+<kw name="浏览器最大化" library="常用方法">
+<kw name="Maximize Browser Window" library="Selenium2Library">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20201127 14:58:03.863" endtime="20201127 14:58:06.285"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:03.863" endtime="20201127 14:58:06.285"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@maxlength='11']</arg>
+<arg>${user}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:06.285" level="INFO">Typing text '15300000000' into text field 'xpath=//input[@maxlength='11']'.</msg>
+<status status="PASS" starttime="20201127 14:58:06.285" endtime="20201127 14:58:07.324"></status>
+</kw>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//input[@type='password']</arg>
+<arg>${pwd}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:07.326" level="INFO">Typing text '00000000' into text field 'xpath=//input[@type='password']'.</msg>
+<status status="PASS" starttime="20201127 14:58:07.326" endtime="20201127 14:58:08.353"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[text()='登录']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:08.354" level="INFO">Clicking element 'xpath=//span[text()='登录']'.</msg>
+<status status="PASS" starttime="20201127 14:58:08.353" endtime="20201127 14:58:09.016"></status>
+</kw>
+<kw name="Wait Until Element Contains" library="Selenium2Library">
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<arguments>
+<arg>xpath=//a[text()='权限']</arg>
+<arg>权限</arg>
+<arg>10</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:09.016" endtime="20201127 14:58:14.596"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:57:58.955" endtime="20201127 14:58:14.596"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:57:58.942" endtime="20201127 14:58:14.596"></status>
+</kw>
+<test id="s1-s1-s1-t1" name="000-员工管理-组织结构查询">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:14.598" level="INFO">Clicking element 'xpath=//a[text()='权限']'.</msg>
+<status status="PASS" starttime="20201127 14:58:14.598" endtime="20201127 14:58:15.252"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:14.598" endtime="20201127 14:58:15.252"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>员工管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:15.253" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='员工管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:15.253" endtime="20201127 14:58:15.897"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:15.252" endtime="20201127 14:58:15.897"></status>
+</kw>
+<kw name="关闭页签" library="商户后台操作-页面元素">
+<arguments>
+<arg>商户管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[text()='${page_name}']/following-sibling::i</arg>
+</arguments>
+<msg timestamp="20201127 14:58:15.898" level="INFO">Clicking element 'xpath=//span[text()='商户管理']/following-sibling::i'.</msg>
+<status status="PASS" starttime="20201127 14:58:15.898" endtime="20201127 14:58:16.788"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:15.897" endtime="20201127 14:58:16.788"></status>
+</kw>
+<kw name="更多筛选按钮" library="商户后台操作-页面元素">
+<kw name="Comment" library="BuiltIn">
+<doc>Displays the given messages in the log file as keyword arguments.</doc>
+<arguments>
+<arg>Click Element</arg>
+<arg>xpath=//button[@class='ivu-btn ivu-btn-default']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:16.789" endtime="20201127 14:58:16.789"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>list</arg>
+<arg>更多筛选</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:16.790" endtime="20201127 14:58:16.790"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:16.791" level="INFO">Clicking element 'xpath=//button/span[contains(text(),'更多筛选')]'.</msg>
+<status status="PASS" starttime="20201127 14:58:16.791" endtime="20201127 14:58:17.467"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:16.790" endtime="20201127 14:58:17.467"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:16.789" endtime="20201127 14:58:17.467"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:16.788" endtime="20201127 14:58:17.467"></status>
+</kw>
+<kw name="树形-单选-组织机构" library="商户后台操作-页面元素">
+<doc>${orgtext} | ${label} | ${org}# 标签名,html标签,组织名</doc>
+<arguments>
+<arg>组织机构</arg>
+<arg>span</arg>
+<arg>上海闵行区上海浦江万达</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:17.469" endtime="20201127 14:58:17.469"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//span[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:17.470" level="INFO">Typing text '上海闵行区上海浦江万达' into text field '//span[contains(text(),'组织机构')]/following-sibling::div//input[@class='vue-treeselect__input']'.</msg>
+<status status="PASS" starttime="20201127 14:58:17.470" endtime="20201127 14:58:18.552"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:17.469" endtime="20201127 14:58:18.552"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:19.554" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:18.552" endtime="20201127 14:58:19.554"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[@class='vue-treeselect__label' and text()='${org}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:19.555" level="INFO">Clicking element '//label[@class='vue-treeselect__label' and text()='上海闵行区上海浦江万达']'.</msg>
+<status status="PASS" starttime="20201127 14:58:19.555" endtime="20201127 14:58:20.245"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:17.469" endtime="20201127 14:58:20.245"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>查询</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:20.246" level="INFO">Clicking element 'xpath=//button/span[text()='查询']'.</msg>
+<status status="PASS" starttime="20201127 14:58:20.246" endtime="20201127 14:58:20.930"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:20.246" endtime="20201127 14:58:20.930"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:20.931" endtime="20201127 14:58:20.931"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:20.245" endtime="20201127 14:58:20.931"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:14.596" endtime="20201127 14:58:20.932" critical="yes"></status>
+</test>
+<test id="s1-s1-s1-t2" name="000-员工管理-新增-组织结构选择">
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>添加</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:20.935" level="INFO">Clicking element 'xpath=//button/span[text()='添加']'.</msg>
+<status status="PASS" starttime="20201127 14:58:20.935" endtime="20201127 14:58:21.580"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:20.934" endtime="20201127 14:58:21.580"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:21.580" endtime="20201127 14:58:21.580"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:20.934" endtime="20201127 14:58:21.581"></status>
+</kw>
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>手机号码</arg>
+<arg>label</arg>
+<arg>13612000004</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:21.582" level="INFO">Typing text '13612000004' into text field '//label[contains(text(),'手机号码')]/following-sibling::div[1]/div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:58:21.582" endtime="20201127 14:58:22.631"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:21.581" endtime="20201127 14:58:22.631"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:22.631" endtime="20201127 14:58:22.632"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:21.581" endtime="20201127 14:58:22.632"></status>
+</kw>
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>姓名</arg>
+<arg>label</arg>
+<arg>欧阳圣二凤</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:22.633" level="INFO">Typing text '欧阳圣二凤' into text field '//label[contains(text(),'姓名')]/following-sibling::div[1]/div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:58:22.633" endtime="20201127 14:58:23.635"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:22.632" endtime="20201127 14:58:23.635"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:23.635" endtime="20201127 14:58:23.636"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:22.632" endtime="20201127 14:58:23.636"></status>
+</kw>
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>邮箱地址</arg>
+<arg>label</arg>
+<arg>13612000004@163.com</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:23.638" level="INFO">Typing text '13612000004@163.com' into text field '//label[contains(text(),'邮箱地址')]/following-sibling::div[1]/div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:58:23.637" endtime="20201127 14:58:24.753"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:23.637" endtime="20201127 14:58:24.754"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:24.755" endtime="20201127 14:58:24.757"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:23.636" endtime="20201127 14:58:24.758"></status>
+</kw>
+<kw name="树形-单选-组织机构" library="商户后台操作-页面元素">
+<doc>${orgtext} | ${label} | ${org}# 标签名,html标签,组织名</doc>
+<arguments>
+<arg>组织机构</arg>
+<arg>label</arg>
+<arg>上海闵行区上海浦江万达</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:24.763" level="INFO">Typing text '上海闵行区上海浦江万达' into text field '//label[contains(text(),'组织机构')]/following-sibling::div//input[@class='vue-treeselect__input']'.</msg>
+<status status="PASS" starttime="20201127 14:58:24.763" endtime="20201127 14:58:25.806"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:24.762" endtime="20201127 14:58:25.806"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${orgtext}')]/following-sibling::div//input[@class='vue-treeselect__input']</arg>
+<arg>${org}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:25.806" endtime="20201127 14:58:25.807"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:26.808" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:25.807" endtime="20201127 14:58:26.808"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[@class='vue-treeselect__label' and text()='${org}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:26.809" level="INFO">Clicking element '//label[@class='vue-treeselect__label' and text()='上海闵行区上海浦江万达']'.</msg>
+<status status="PASS" starttime="20201127 14:58:26.808" endtime="20201127 14:58:27.463"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:24.762" endtime="20201127 14:58:27.463"></status>
+</kw>
+<kw name="下拉控件" library="商户后台操作-页面元素">
+<doc># |字段文案| 字段标签| 填入内容</doc>
+<arguments>
+<arg>角色</arg>
+<arg>label</arg>
+<arg>所有角色测试</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:27.464" level="INFO">Clicking element '//label[contains(text(),'角色')]/following-sibling::div[1]/div[1]'.</msg>
+<status status="PASS" starttime="20201127 14:58:27.464" endtime="20201127 14:58:28.129"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:27.464" endtime="20201127 14:58:28.129"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:28.129" endtime="20201127 14:58:28.130"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:29.130" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:28.130" endtime="20201127 14:58:29.130"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:29.131" level="INFO">Clicking element '//label[contains(text(),'角色')]/following-sibling::div[1]/div[1]//li[text()='所有角色测试']'.</msg>
+<status status="PASS" starttime="20201127 14:58:29.131" endtime="20201127 14:58:29.784"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:29.130" endtime="20201127 14:58:29.784"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:29.784" endtime="20201127 14:58:29.784"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:27.463" endtime="20201127 14:58:29.785"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'邮箱地址')]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:29.785" level="INFO">Clicking element '//label[contains(text(),'邮箱地址')]'.</msg>
+<status status="PASS" starttime="20201127 14:58:29.785" endtime="20201127 14:58:30.428"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>取消</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:30.429" level="INFO">Clicking element 'xpath=//button/span[text()='取消']'.</msg>
+<status status="PASS" starttime="20201127 14:58:30.429" endtime="20201127 14:58:31.175"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:30.428" endtime="20201127 14:58:31.175"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:31.175" endtime="20201127 14:58:31.175"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:30.428" endtime="20201127 14:58:31.175"></status>
+</kw>
+<kw name="Comment" library="BuiltIn">
+<doc>Displays the given messages in the log file as keyword arguments.</doc>
+<arguments>
+<arg>${msg}</arg>
+<arg>获取-操作结果</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:31.175" endtime="20201127 14:58:31.175"></status>
+</kw>
+<kw name="Comment" library="BuiltIn">
+<doc>Displays the given messages in the log file as keyword arguments.</doc>
+<arguments>
+<arg>Should Contain</arg>
+<arg>${msg}</arg>
+<arg>成功</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:31.175" endtime="20201127 14:58:31.176"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:20.932" endtime="20201127 14:58:31.176" critical="yes"></status>
+</test>
+<test id="s1-s1-s1-t3" name="000-角色管理-设置权限">
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>角色管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:31.179" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='角色管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:31.178" endtime="20201127 14:58:31.826"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:31.177" endtime="20201127 14:58:31.826"></status>
+</kw>
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>角色名称</arg>
+<arg>span</arg>
+<arg>测试权限随时变动</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:31.827" endtime="20201127 14:58:31.827"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:31.828" level="INFO">Typing text '测试权限随时变动' into text field '//span[contains(text(),'角色名称')]/following-sibling::div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:58:31.828" endtime="20201127 14:58:33.037"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:31.828" endtime="20201127 14:58:33.037"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:31.826" endtime="20201127 14:58:33.037"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>查询</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:33.039" level="INFO">Clicking element 'xpath=//button/span[text()='查询']'.</msg>
+<status status="PASS" starttime="20201127 14:58:33.038" endtime="20201127 14:58:33.706"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:33.038" endtime="20201127 14:58:33.706"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:33.706" endtime="20201127 14:58:33.706"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:33.038" endtime="20201127 14:58:33.707"></status>
+</kw>
+<kw name="操作列-按钮" library="商户后台操作-页面元素">
+<doc># 操作名</doc>
+<arguments>
+<arg>设置权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//i[@title='${opname}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:33.707" level="INFO">Clicking element '//i[@title='设置权限']'.</msg>
+<status status="PASS" starttime="20201127 14:58:33.707" endtime="20201127 14:58:34.353"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:35.353" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:34.353" endtime="20201127 14:58:35.353"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:33.707" endtime="20201127 14:58:35.353"></status>
+</kw>
+<kw name="下拉控件" library="商户后台操作-页面元素">
+<doc># |字段文案| 字段标签| 填入内容</doc>
+<arguments>
+<arg>操作系统</arg>
+<arg>label</arg>
+<arg>店务通</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:35.355" level="INFO">Clicking element '//label[contains(text(),'操作系统')]/following-sibling::div[1]/div[1]'.</msg>
+<status status="PASS" starttime="20201127 14:58:35.355" endtime="20201127 14:58:35.997"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:35.354" endtime="20201127 14:58:35.997"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:35.997" endtime="20201127 14:58:35.997"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:37.000" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:35.998" endtime="20201127 14:58:37.000"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:37.001" level="INFO">Clicking element '//label[contains(text(),'操作系统')]/following-sibling::div[1]/div[1]//li[text()='店务通']'.</msg>
+<status status="PASS" starttime="20201127 14:58:37.001" endtime="20201127 14:58:37.667"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:37.000" endtime="20201127 14:58:37.667"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:37.667" endtime="20201127 14:58:37.668"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:35.354" endtime="20201127 14:58:37.668"></status>
+</kw>
+<kw name="权限树-节点选择" library="商户后台操作-页面元素">
+<doc>${treename}, ${opt}
+权限树节点，操作类型，折叠or勾选全部or 单个功能
+'${opt}'=='click'---折叠
+'${opt}'=='check'---勾选菜单，设置所有功能
+'${opt}'=='select'---勾选单个功能点</doc>
+<arguments>
+<arg>设备管理</arg>
+<arg>click</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='click'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//span[text()='${treename}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:37.672" level="INFO">Clicking element '//span[text()='设备管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:37.671" endtime="20201127 14:58:38.321"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:37.671" endtime="20201127 14:58:38.321"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='check'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']/preceding-sibling::label/span</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.321" endtime="20201127 14:58:38.322"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='select'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${treename}')]/span</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.323" endtime="20201127 14:58:38.324"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:37.670" endtime="20201127 14:58:38.324"></status>
+</kw>
+<kw name="权限树-节点选择" library="商户后台操作-页面元素">
+<doc>${treename}, ${opt}
+权限树节点，操作类型，折叠or勾选全部or 单个功能
+'${opt}'=='click'---折叠
+'${opt}'=='check'---勾选菜单，设置所有功能
+'${opt}'=='select'---勾选单个功能点</doc>
+<arguments>
+<arg>资产管理</arg>
+<arg>click</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='click'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//span[text()='${treename}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:38.328" level="INFO">Clicking element '//span[text()='资产管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:38.327" endtime="20201127 14:58:38.983"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:38.327" endtime="20201127 14:58:38.983"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='check'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']/preceding-sibling::label/span</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.983" endtime="20201127 14:58:38.983"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='select'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${treename}')]/span</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.984" endtime="20201127 14:58:38.984"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:38.327" endtime="20201127 14:58:38.984"></status>
+</kw>
+<kw name="权限树-节点选择" library="商户后台操作-页面元素">
+<doc>${treename}, ${opt}
+权限树节点，操作类型，折叠or勾选全部or 单个功能
+'${opt}'=='click'---折叠
+'${opt}'=='check'---勾选菜单，设置所有功能
+'${opt}'=='select'---勾选单个功能点</doc>
+<arguments>
+<arg>机台收货</arg>
+<arg>select</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='click'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.986" endtime="20201127 14:58:38.987"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='check'</arg>
+<arg>Click Element</arg>
+<arg>//span[text()='${treename}']/preceding-sibling::label/span</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:38.987" endtime="20201127 14:58:38.987"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${opt}'=='select'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${treename}')]/span</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${treename}')]/span</arg>
+</arguments>
+<msg timestamp="20201127 14:58:38.988" level="INFO">Clicking element '//label[contains(text(),'机台收货')]/span'.</msg>
+<status status="PASS" starttime="20201127 14:58:38.988" endtime="20201127 14:58:39.632"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:38.987" endtime="20201127 14:58:39.632"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:38.986" endtime="20201127 14:58:39.632"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>确定</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:39.634" level="INFO">Clicking element 'xpath=//button/span[text()='确定']'.</msg>
+<status status="PASS" starttime="20201127 14:58:39.633" endtime="20201127 14:58:40.276"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:39.633" endtime="20201127 14:58:40.276"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:40.276" endtime="20201127 14:58:40.277"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:39.632" endtime="20201127 14:58:40.277"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:31.176" endtime="20201127 14:58:40.277" critical="yes"></status>
+</test>
+<status status="PASS" starttime="20201127 14:57:58.758" endtime="20201127 14:58:40.278"></status>
+</suite>
+<suite id="s1-s1-s2" name="001-权限-系统管理" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\001-权限-系统管理.robot">
+<test id="s1-s1-s2-t1" name="模块检查">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:40.298" level="INFO">Clicking element 'xpath=//a[text()='权限']'.</msg>
+<status status="PASS" starttime="20201127 14:58:40.298" endtime="20201127 14:58:40.985"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:40.297" endtime="20201127 14:58:40.985"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:40.297" endtime="20201127 14:58:40.985" critical="yes"></status>
+</test>
+<test id="s1-s1-s2-t2" name="系统管理-商户管理-查看">
+<kw name="判断元素是否存在" library="常用方法">
+<arguments>
+<arg>//span[@data-v-689eca24 and text()='商户管理']</arg>
+</arguments>
+<kw name="Run Keyword And Return Status" library="BuiltIn">
+<doc>Runs the given keyword with given arguments and returns the status as a Boolean value.</doc>
+<arguments>
+<arg>wait until page contains element</arg>
+<arg>${xpath}</arg>
+<arg>2</arg>
+</arguments>
+<assign>
+<var>${status}</var>
+</assign>
+<kw name="Wait Until Page Contains Element" library="Selenium2Library">
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<arguments>
+<arg>${xpath}</arg>
+<arg>2</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:40.988" endtime="20201127 14:58:41.298"></status>
+</kw>
+<msg timestamp="20201127 14:58:41.298" level="INFO">${status} = True</msg>
+<status status="PASS" starttime="20201127 14:58:40.988" endtime="20201127 14:58:41.298"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:40.988" endtime="20201127 14:58:41.298"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>商户管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:41.299" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='商户管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:41.299" endtime="20201127 14:58:41.951"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:41.299" endtime="20201127 14:58:41.951"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:40.986" endtime="20201127 14:58:41.951" critical="yes"></status>
+</test>
+<status status="PASS" starttime="20201127 14:58:40.282" endtime="20201127 14:58:41.952"></status>
+</suite>
+<suite id="s1-s1-s3" name="002-权限-系统日志" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\002-权限-系统日志.robot">
+<test id="s1-s1-s3-t1" name="系统日志-日志管理">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:41.964" level="INFO">Clicking element 'xpath=//a[text()='权限']'.</msg>
+<status status="PASS" starttime="20201127 14:58:41.964" endtime="20201127 14:58:42.593"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:41.963" endtime="20201127 14:58:42.593"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>系统日志</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:42.594" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='系统日志']'.</msg>
+<status status="PASS" starttime="20201127 14:58:42.594" endtime="20201127 14:58:43.234"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:42.593" endtime="20201127 14:58:43.234"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>日志管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:43.238" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='日志管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:43.236" endtime="20201127 14:58:43.892"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:43.235" endtime="20201127 14:58:43.892"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:41.962" endtime="20201127 14:58:43.892" critical="yes"></status>
+</test>
+<status status="PASS" starttime="20201127 14:58:41.954" endtime="20201127 14:58:43.893"></status>
+</suite>
+<suite id="s1-s1-s4" name="003-权限-门店管理" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\003-权限-门店管理.robot">
+<test id="s1-s1-s4-t1" name="门店列表-导入">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>权限</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:43.906" level="INFO">Clicking element 'xpath=//a[text()='权限']'.</msg>
+<status status="PASS" starttime="20201127 14:58:43.906" endtime="20201127 14:58:44.622"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:43.905" endtime="20201127 14:58:44.622"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>门店管理</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:44.623" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='门店管理']'.</msg>
+<status status="PASS" starttime="20201127 14:58:44.623" endtime="20201127 14:58:45.268"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:44.622" endtime="20201127 14:58:45.268"></status>
+</kw>
+<kw name="左侧菜单-选择" library="商户后台操作-页面元素">
+<arguments>
+<arg>门店列表</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//span[@data-v-689eca24='' and text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:45.269" level="INFO">Clicking element 'xpath=//span[@data-v-689eca24='' and text()='门店列表']'.</msg>
+<status status="PASS" starttime="20201127 14:58:45.269" endtime="20201127 14:58:45.914"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:45.268" endtime="20201127 14:58:45.914"></status>
+</kw>
+<kw name="导入" library="商户后台操作-页面元素">
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='导入']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:45.915" level="INFO">Clicking element 'xpath=//button/span[text()='导入']'.</msg>
+<status status="PASS" starttime="20201127 14:58:45.915" endtime="20201127 14:58:46.567"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//div[text()='下载模版']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:46.567" level="INFO">Clicking element 'xpath=//div[text()='下载模版']'.</msg>
+<status status="PASS" starttime="20201127 14:58:46.567" endtime="20201127 14:58:47.209"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:45.914" endtime="20201127 14:58:47.209"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:43.904" endtime="20201127 14:58:47.209" critical="yes"></status>
+</test>
+<test id="s1-s1-s4-t2" name="门店列表-导出">
+<kw name="导出" library="商户后台操作-页面元素">
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//button/span[text()='导出']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:47.212" level="INFO">Clicking element '//button/span[text()='导出']'.</msg>
+<kw name="Capture Page Screenshot" library="Selenium2Library">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20201127 14:58:48.164" level="INFO" html="yes">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20201127 14:58:47.527" endtime="20201127 14:58:48.164"></status>
+</kw>
+<msg timestamp="20201127 14:58:48.166" level="FAIL">Element with locator '//button/span[text()='导出']' not found.</msg>
+<status status="FAIL" starttime="20201127 14:58:47.212" endtime="20201127 14:58:48.166"></status>
+</kw>
+<status status="FAIL" starttime="20201127 14:58:47.211" endtime="20201127 14:58:48.166"></status>
+</kw>
+<status status="FAIL" starttime="20201127 14:58:47.210" endtime="20201127 14:58:48.167" critical="yes">Element with locator '//button/span[text()='导出']' not found.</status>
+</test>
+<status status="FAIL" starttime="20201127 14:58:43.895" endtime="20201127 14:58:48.167"></status>
+</suite>
+<suite id="s1-s1-s5" name="004-CMS-广告系统" source="D:\EclipseWork\AutoTest\超乐场运营管理平台\冒烟测试\004-CMS-广告系统.robot">
+<test id="s1-s1-s5-t1" name="广告位管理-查询-默认">
+<kw name="切换模块" library="商户后台操作-页面元素">
+<arguments>
+<arg>CMS</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//a[text()='${text}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:48.181" level="INFO">Clicking element 'xpath=//a[text()='CMS']'.</msg>
+<status status="PASS" starttime="20201127 14:58:48.180" endtime="20201127 14:58:48.831"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:48.180" endtime="20201127 14:58:48.831"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>list</arg>
+<arg>更多筛选</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:48.832" endtime="20201127 14:58:48.832"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:48.833" level="INFO">Clicking element 'xpath=//button/span[contains(text(),'更多筛选')]'.</msg>
+<status status="PASS" starttime="20201127 14:58:48.832" endtime="20201127 14:58:49.524"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:48.832" endtime="20201127 14:58:49.524"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:48.831" endtime="20201127 14:58:49.524"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:48.179" endtime="20201127 14:58:49.524" critical="yes"></status>
+</test>
+<test id="s1-s1-s5-t2" name="广告位管理-添加广告位">
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>添加广告位</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:49.527" level="INFO">Clicking element 'xpath=//button/span[text()='添加广告位']'.</msg>
+<status status="PASS" starttime="20201127 14:58:49.527" endtime="20201127 14:58:50.171"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:49.526" endtime="20201127 14:58:50.171"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:50.171" endtime="20201127 14:58:50.172"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:49.526" endtime="20201127 14:58:50.172"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:51.174" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:50.172" endtime="20201127 14:58:51.174"></status>
+</kw>
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>广告位名称</arg>
+<arg>label</arg>
+<arg>微信Banner01</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:58:51.175" level="INFO">Typing text '微信Banner01' into text field '//label[contains(text(),'广告位名称')]/following-sibling::div[1]/div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:58:51.175" endtime="20201127 14:58:52.240"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:51.175" endtime="20201127 14:58:52.240"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:52.240" endtime="20201127 14:58:52.241"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:51.174" endtime="20201127 14:58:52.241"></status>
+</kw>
+<kw name="下拉控件" library="商户后台操作-页面元素">
+<doc># |字段文案| 字段标签| 填入内容</doc>
+<arguments>
+<arg>渠道</arg>
+<arg>label</arg>
+<arg>微信</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:52.242" level="INFO">Clicking element '//label[contains(text(),'渠道')]/following-sibling::div[1]/div[1]'.</msg>
+<status status="PASS" starttime="20201127 14:58:52.242" endtime="20201127 14:58:52.893"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:52.241" endtime="20201127 14:58:52.893"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:52.893" endtime="20201127 14:58:52.894"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:53.894" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:52.894" endtime="20201127 14:58:53.894"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:53.895" level="INFO">Clicking element '//label[contains(text(),'渠道')]/following-sibling::div[1]/div[1]//li[text()='微信']'.</msg>
+<status status="PASS" starttime="20201127 14:58:53.895" endtime="20201127 14:58:54.544"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:53.894" endtime="20201127 14:58:54.544"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:54.544" endtime="20201127 14:58:54.545"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:52.241" endtime="20201127 14:58:54.545"></status>
+</kw>
+<kw name="下拉控件" library="商户后台操作-页面元素">
+<doc># |字段文案| 字段标签| 填入内容</doc>
+<arguments>
+<arg>广告位类型</arg>
+<arg>label</arg>
+<arg>Banner</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:54.546" level="INFO">Clicking element '//label[contains(text(),'广告位类型')]/following-sibling::div[1]/div[1]'.</msg>
+<status status="PASS" starttime="20201127 14:58:54.546" endtime="20201127 14:58:55.191"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:54.545" endtime="20201127 14:58:55.191"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:55.191" endtime="20201127 14:58:55.192"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:56.192" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:55.192" endtime="20201127 14:58:56.192"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:56.193" level="INFO">Clicking element '//label[contains(text(),'广告位类型')]/following-sibling::div[1]/div[1]//li[text()='Banner']'.</msg>
+<status status="PASS" starttime="20201127 14:58:56.192" endtime="20201127 14:58:56.840"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:56.192" endtime="20201127 14:58:56.840"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:56.840" endtime="20201127 14:58:56.840"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:54.545" endtime="20201127 14:58:56.841"></status>
+</kw>
+<kw name="下拉控件" library="商户后台操作-页面元素">
+<doc># |字段文案| 字段标签| 填入内容</doc>
+<arguments>
+<arg>广告类型</arg>
+<arg>label</arg>
+<arg>静态图片</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<msg timestamp="20201127 14:58:56.842" level="INFO">Clicking element '//label[contains(text(),'广告类型')]/following-sibling::div[1]/div[1]'.</msg>
+<status status="PASS" starttime="20201127 14:58:56.842" endtime="20201127 14:58:57.484"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:56.841" endtime="20201127 14:58:57.484"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:57.484" endtime="20201127 14:58:57.485"></status>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>1</arg>
+</arguments>
+<msg timestamp="20201127 14:58:58.485" level="INFO">Slept 1 second</msg>
+<status status="PASS" starttime="20201127 14:58:57.485" endtime="20201127 14:58:58.485"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>Click Element</arg>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//label[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:58:58.486" level="INFO">Clicking element '//label[contains(text(),'广告类型')]/following-sibling::div[1]/div[1]//li[text()='静态图片']'.</msg>
+<status status="PASS" starttime="20201127 14:58:58.486" endtime="20201127 14:58:59.137"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:58.485" endtime="20201127 14:58:59.137"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>Click Element</arg>
+<arg>//span[contains(text(),'${labtext}')]/following-sibling::div[1]/div[1]//li[text()='${itemtext}']</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:59.137" endtime="20201127 14:58:59.138"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:56.841" endtime="20201127 14:58:59.138"></status>
+</kw>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>//*[@id="advertising-space-create"]/form/div[5]/div/div/div[1]/div/div/img</arg>
+</arguments>
+<msg timestamp="20201127 14:58:59.139" level="INFO">Clicking element '//*[@id="advertising-space-create"]/form/div[5]/div/div/div[1]/div/div/img'.</msg>
+<status status="PASS" starttime="20201127 14:58:59.138" endtime="20201127 14:58:59.782"></status>
+</kw>
+<kw name="Set Clip Text" library="win_fileupload">
+<doc>设置剪切板的内容</doc>
+<arguments>
+<arg>C:\\Users\\ADMIN\\Pictures\\prd\\0201107124355.png</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:58:59.782" endtime="20201127 14:58:59.783"></status>
+</kw>
+<kw name="等待" library="常用方法">
+<arguments>
+<arg>2</arg>
+</arguments>
+<kw name="Sleep" library="BuiltIn">
+<doc>Pauses the test executed for the given time.</doc>
+<arguments>
+<arg>${times}</arg>
+</arguments>
+<msg timestamp="20201127 14:59:01.785" level="INFO">Slept 2 seconds</msg>
+<status status="PASS" starttime="20201127 14:58:59.784" endtime="20201127 14:59:01.785"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:59.783" endtime="20201127 14:59:01.785"></status>
+</kw>
+<kw name="Two Keys" library="win_fileupload">
+<doc>模拟组合按键</doc>
+<arguments>
+<arg>ctrl</arg>
+<arg>v</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:59:01.785" endtime="20201127 14:59:01.787"></status>
+</kw>
+<kw name="One Key" library="win_fileupload">
+<doc>模拟单个按键'enter','ctrl','v','vk_down','vk_up','vk_escape'</doc>
+<arguments>
+<arg>enter</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:59:01.787" endtime="20201127 14:59:03.788"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>确定</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:59:03.790" level="INFO">Clicking element 'xpath=//button/span[text()='确定']'.</msg>
+<status status="PASS" starttime="20201127 14:59:03.789" endtime="20201127 14:59:04.443"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:03.789" endtime="20201127 14:59:04.443"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:59:04.443" endtime="20201127 14:59:04.444"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:03.788" endtime="20201127 14:59:04.444"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:58:49.525" endtime="20201127 14:59:04.444" critical="yes"></status>
+</test>
+<test id="s1-s1-s5-t3" name="广告位管理-查询-广告位">
+<kw name="输入框" library="商户后台操作-页面元素">
+<arguments>
+<arg>广告位</arg>
+<arg>span</arg>
+<arg>首页上面</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='label'</arg>
+<arg>input text</arg>
+<arg>//label[contains(text(),'${inputlable}')]/following-sibling::div[1]/div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:59:04.446" endtime="20201127 14:59:04.446"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='span'</arg>
+<arg>input text</arg>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<kw name="Input Text" library="Selenium2Library">
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<arguments>
+<arg>//span[contains(text(),'${inputlable}')]/following-sibling::div[1]/input</arg>
+<arg>${inputtext}</arg>
+</arguments>
+<msg timestamp="20201127 14:59:04.447" level="INFO">Typing text '首页上面' into text field '//span[contains(text(),'广告位')]/following-sibling::div[1]/input'.</msg>
+<status status="PASS" starttime="20201127 14:59:04.447" endtime="20201127 14:59:05.505"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:04.446" endtime="20201127 14:59:05.505"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:04.445" endtime="20201127 14:59:05.505"></status>
+</kw>
+<kw name="功能按钮" library="商户后台操作-页面元素">
+<doc># 按钮名称，标识 button 还是 list</doc>
+<arguments>
+<arg>button</arg>
+<arg>查询</arg>
+</arguments>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='button'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<kw name="Click Element" library="Selenium2Library">
+<doc>Click the element identified by ``locator``.</doc>
+<arguments>
+<arg>xpath=//button/span[text()='${spantext}']</arg>
+</arguments>
+<msg timestamp="20201127 14:59:05.507" level="INFO">Clicking element 'xpath=//button/span[text()='查询']'.</msg>
+<status status="PASS" starttime="20201127 14:59:05.506" endtime="20201127 14:59:06.174"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:05.506" endtime="20201127 14:59:06.174"></status>
+</kw>
+<kw name="Run Keyword If" library="BuiltIn">
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<arguments>
+<arg>'${label}'=='list'</arg>
+<arg>Click Element</arg>
+<arg>xpath=//button/span[contains(text(),'${spantext}')]</arg>
+</arguments>
+<status status="PASS" starttime="20201127 14:59:06.175" endtime="20201127 14:59:06.175"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:05.505" endtime="20201127 14:59:06.176"></status>
+</kw>
+<status status="PASS" starttime="20201127 14:59:04.444" endtime="20201127 14:59:06.176" critical="yes"></status>
+</test>
+<status status="PASS" starttime="20201127 14:58:48.171" endtime="20201127 14:59:06.177"></status>
+</suite>
+<status status="FAIL" starttime="20201127 14:57:58.755" endtime="20201127 14:59:06.184"></status>
+</suite>
+<status status="FAIL" starttime="20201127 14:57:58.720" endtime="20201127 14:59:06.192"></status>
+</suite>
+<statistics>
+<total>
+<stat pass="10" fail="1">Critical Tests</stat>
+<stat pass="10" fail="1">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="10" fail="1" id="s1" name="超乐场运营管理平台">超乐场运营管理平台</stat>
+<stat pass="10" fail="1" id="s1-s1" name="冒烟测试">超乐场运营管理平台.冒烟测试</stat>
+<stat pass="3" fail="0" id="s1-s1-s1" name="000-控件演示">超乐场运营管理平台.冒烟测试.000-控件演示</stat>
+<stat pass="2" fail="0" id="s1-s1-s2" name="001-权限-系统管理">超乐场运营管理平台.冒烟测试.001-权限-系统管理</stat>
+<stat pass="1" fail="0" id="s1-s1-s3" name="002-权限-系统日志">超乐场运营管理平台.冒烟测试.002-权限-系统日志</stat>
+<stat pass="1" fail="1" id="s1-s1-s4" name="003-权限-门店管理">超乐场运营管理平台.冒烟测试.003-权限-门店管理</stat>
+<stat pass="3" fail="0" id="s1-s1-s5" name="004-CMS-广告系统">超乐场运营管理平台.冒烟测试.004-CMS-广告系统</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
